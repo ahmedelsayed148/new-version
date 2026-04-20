@@ -1,0 +1,4 @@
+interface:
+  display_name: "TryGC Campaign Workflow"
+  short_description: "Run TryGC influencer campaign operations"
+  default_prompt: "Use $trygc-campaign-workflow to audit this influencer campaign and return owner-assigned next actions."

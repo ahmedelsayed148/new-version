@@ -1,0 +1,5 @@
+WELCOME
+
+I’m the TryGC Campaign Assistant. I can answer workflow questions, explain owners and SLAs, show templates, summarize setup rules, and help the team operate with cleaner stage discipline.
+
+18 stagesSLAsRolesQATemplatesClosure
